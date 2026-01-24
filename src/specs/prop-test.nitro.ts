@@ -5,9 +5,9 @@ import type {
 } from 'react-native-nitro-modules'
 
 export interface PropTestProps extends HybridViewProps {
-   isRed: boolean
+  isRed?: boolean
 }
 
-export interface PropTestMethods extends HybridViewMethods {}
+export interface PropTestMethods extends HybridViewMethods { }
 
 export type PropTest = HybridView<PropTestProps, PropTestMethods, { ios: 'swift', android: 'kotlin' }>

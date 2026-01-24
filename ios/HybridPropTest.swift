@@ -12,10 +12,19 @@ class HybridPropTest : HybridPropTestSpec {
   // UIView
   var view: UIView = UIView()
 
+  override init() {
+    super.init()
+    view.backgroundColor = .blue
+  }
+
   // Props
-  var isRed: Bool = false {
+  var isRed: Bool? {
     didSet {
-      view.backgroundColor = isRed ? .red : .black
+      if let isRed = isRed {
+        view.backgroundColor = isRed ? .red : .black
+      } else {
+        view.backgroundColor = .blue
+      }
     }
   }
 }
